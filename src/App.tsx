@@ -1,6 +1,7 @@
 import { BrowserRouter, Link, Route, Routes } from 'react-router'
 import { ChatWindow } from './components/ChatWindow.tsx'
 import { HomePage } from './components/HomePage.tsx'
+import { Playground } from './components/Playground.tsx'
 
 export default function App() {
   
@@ -12,6 +13,8 @@ export default function App() {
             <Link className='text-blue-300 px-2 font-bold rounded-full hover:bg-purple-200 transition duration-100' to="/">Home</Link>
             <span className='text-blue-300 font-bold'>|</span>
             <Link className='text-blue-300 px-2 font-bold rounded-full hover:bg-purple-200 transition duration-100' to="/chat">Chat</Link>
+            <span className='text-blue-300 font-bold'>|</span>
+            <Link className='text-blue-300 px-2 font-bold rounded-full hover:bg-purple-200 transition duration-100' to="/playground">Playground</Link>
           </nav>
 
           <div className='justify-self-end flex items-center px-6 py-3 shadow rounded-full bg-linear-to-b from-white to-blue-200'>
@@ -26,6 +29,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/chat" element={<ChatWindow />} />
+           <Route path="/playground" element={<Playground />} />
         </Routes>
       </div>
     </BrowserRouter>

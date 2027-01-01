@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type SubmitEvent } from 'react'
 import type { ChatMessage } from '../../shared/events.ts'
 import { ConnectionButton } from './ConnectionButton.tsx'
 import { socket } from './../socket.ts'
+import './ChatWindow.css'
 
 export function ChatWindow() {
   const [messages, setMessages] = useState<ChatMessage[]>([])

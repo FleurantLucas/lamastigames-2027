@@ -4,13 +4,15 @@ import type {
   PlayToClient,
   PlayToServer,
   Status,
-} from '../shared/playground.ts'
+} from '../../shared/playground.ts'
+
+import "./Playground.css"
 
 const socket: Socket<PlayToClient, PlayToServer> = io('http://localhost:3100', {
   autoConnect: false,
 })
 
-export default function Playground() {
+export function Playground() {
   const [log, setLog] = useState<string[]>([])
 
   function add(line: string) {
@@ -54,7 +56,7 @@ export default function Playground() {
   }
 
   return (
-    <main>
+    <div className='playground'>
       <button onClick={sendSeveral}>Several arguments</button>
       <button onClick={askWithCallback}>Ask (callback)</button>
       <button onClick={askWithPromise}>Ask (promise)</button>
@@ -66,6 +68,6 @@ export default function Playground() {
           <li key={index}>{line}</li>
         ))}
       </ol>
-    </main>
+    </div>
   )
 }
