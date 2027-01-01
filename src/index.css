@@ -33,3 +33,12 @@ body {
   font: inherit;
   padding: 0.5rem 0.9rem;
 }
+
+/* Christmas CSS Linear Gradient Background */
+/* #root {
+  background: #2F7336;
+  background: linear-gradient(
+    to right,
+    #2F7336,#AA3A38
+  );
+} */
