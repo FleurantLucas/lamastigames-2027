@@ -1,44 +1,21 @@
 @import "tailwindcss";
 
-:root {
-  color-scheme: light dark;
-  font-family: system-ui, sans-serif;
-}
-body {
-  margin: 0;
-}
-.messages {
-  list-style: none;
-  margin: 0;
-  padding: 0 0 4rem;
-}
-.messages li {
-  padding: 0.6rem 1rem;
-  border-bottom: 1px solid light-dark(#ddd, #333);
-}
-.composer {
-  position: fixed;
-  inset: auto 0 0;
-  display: flex;
-  gap: 0.5rem;
-  padding: 0.5rem;
-  background: light-dark(#f2f2f2, #222);
-}
-.composer input {
-  flex: 1;
-  min-width: 0;
-}
-.composer input,
-.composer button {
-  font: inherit;
-  padding: 0.5rem 0.9rem;
+@font-face {
+  font-family: "Mountains of Christmas";
+  src: url("./assets/fonts/MountainsofChristmas-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
-/* Christmas CSS Linear Gradient Background */
-/* #root {
-  background: #2F7336;
-  background: linear-gradient(
-    to right,
-    #2F7336,#AA3A38
-  );
-} */
+@font-face {
+  font-family: "Mountains of Christmas";
+  src: url("./assets/fonts/MountainsofChristmas-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-xmas: "Mountains of Christmas", cursive;
+}
