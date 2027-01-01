@@ -6,9 +6,10 @@ export default function App() {
   
   return (
     <BrowserRouter>
-      <nav>
-        <Link to="/">Home</Link> |{" "}
-        <Link to="/chat">Chat</Link> |{" "}
+      <nav className='flex items-center justify-center gap-6 px-6 py-3 shadow w-1/5 mx-auto rounded-full bg-linear-to-b from-white to-green-500'>
+        <Link className='text-red-500 font-bold' to="/">Home</Link>
+        <span className='text-red-500 font-bold'>|</span>
+        <Link className='text-red-500 font-bold' to="/chat">Chat</Link>
       </nav>
 
       {/* Routes */}
