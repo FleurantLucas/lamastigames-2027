@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from 'react'
-import { socket } from './socket.ts'
+import { socket } from '../socket.ts'
 
 function subscribe(update: () => void) {
   socket.on('connect', update)
